@@ -9,7 +9,7 @@ Feature per publisher: `hoyoverse` (HoYoverse / miHoYo), `gryphline` (Gryphline 
 
 ```toml
 [dependencies]
-hdiffpatch-rs = { git = "https://github.com/TwintailTeam/hdiffpatch-rs", branch = "master" }
+tt-games-sdk = { git = "https://github.com/TwintailTeam/tt-games-sdk", branch = "main", features = ["hoyoverse"] }
 ```
 
 ## Usage
