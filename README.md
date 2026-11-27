@@ -3,14 +3,15 @@
 SDK for interacting with game publisher APIs.
 
 Feature per publisher: `hoyoverse` (HoYoverse / miHoYo), `gryphline` (Gryphline / HyperGryph), `kurogames` (Kuro Games).
-
 `rpc` (Discord Rich Presence) is on by default. `http` is shared and enabled by the publisher features.
 
-## Usage
+## Installing
 
 ```toml
 tt-games-sdk = { git = "https://github.com/TwintailTeam/tt-games-sdk", features = ["hoyoverse"] }
 ```
+
+## Usage
 
 Discord Rich Presence (`rpc`):
 
