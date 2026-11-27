@@ -8,7 +8,8 @@ Feature per publisher: `hoyoverse` (HoYoverse / miHoYo), `gryphline` (Gryphline 
 ## Installing
 
 ```toml
-tt-games-sdk = { git = "https://github.com/TwintailTeam/tt-games-sdk", features = ["hoyoverse"] }
+[dependencies]
+hdiffpatch-rs = { git = "https://github.com/TwintailTeam/hdiffpatch-rs", branch = "master" }
 ```
 
 ## Usage
