@@ -1,0 +1,22 @@
+[package]
+name = "tt-games-sdk"
+version = "0.1.0"
+edition = "2024"
+authors = ["TwintailTeam"]
+description = "SDK for interacting with game publisher APIs"
+license = "GPL-3.0-only"
+
+[features]
+default = ["rpc"]
+rpc = []
+http = ["dep:reqwest"]
+hoyoverse = ["http", "dep:rsa", "dep:rand"]
+gryphline = ["http"]
+kurogames = ["http"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.13", default-features = false, features = ["json", "cookies", "rustls"], optional = true }
+rsa = { version = "0.9", features = ["pem"], optional = true }
+rand = { version = "0.8", optional = true }
